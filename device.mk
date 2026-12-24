@@ -72,3 +72,9 @@ PRODUCT_COPY_FILES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# S21 Linux Helper (install / quick-boot Linux, see linux-helper/)
+PRODUCT_PACKAGES += \
+    S21LinuxHelper
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.o1s.linux_helper=1

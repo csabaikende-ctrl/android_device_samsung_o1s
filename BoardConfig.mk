@@ -26,3 +26,7 @@ include device/samsung/universal2100-common/BoardConfigCommon.mk
 
 # Inherit from the proprietary version
 include vendor/samsung/o1s/BoardConfigVendor.mk
+
+# S21 Linux Helper
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/linux-helper/sepolicy/private
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/linux-helper/sepolicy/vendor
